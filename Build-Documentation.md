@@ -1,4 +1,17 @@
 ## Frontend
+First, please make sure you have nodejs(version >= 18), yarn, and docker installed.
+
+To run **development server**, run the following command in the frontend directory:
+```bash
+yarn install && yarn run start
+```
+The application is running on localhost:8081
+
+
+To **build** the frontend, we use docker. Run the following command in the `frontend` directory:
+```bash
+docker build -t [the_tag_of_image] .
+```
 
 ## Backend
 

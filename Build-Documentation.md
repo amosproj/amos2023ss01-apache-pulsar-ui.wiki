@@ -2,12 +2,12 @@
 
 ## Backend
 
-To **build ** the application JAR, run the following command in the `backend` directory:
+To **build** the application JAR, run the following command in the `backend` directory:
 
 ```./mvnw package -DskipTests```
 
 
-To **deploy ** the application together with a pulsar instance, start Docker Desktop and run the following command in the root-directory:
+To **deploy** the application together with a pulsar instance, start Docker Desktop and run the following command in the root-directory:
 
 ```docker-compose --profile demodata --profile backend up --build```
 

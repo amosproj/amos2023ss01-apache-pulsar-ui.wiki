@@ -34,3 +34,15 @@ They use the Pulsar Admin Java API to communicate with the Pulsar instance.
 We map the information returned by the Pulsar Admin Java API to custom DTOs to structure and filter the information in a way that makes it easier for the Frontend to process. Since we don't have a lot of domain logic in the services, we also use them in the service-layer to avoid duplication.
 
 ## Frontend
+
+The following diagram shows the architecture of the Frontend of our application.
+
+![image](https://github.com/amosproj/amos2023ss01-apache-pulsar-ui/assets/52439236/f26c3acd-83b5-4a21-9ee6-045e1ddebe47)
+
+### Store
+
+Under the hood, we use Redux for state management. It means that we have a single store for the whole app and every part of it can access (and modify) any data. That provides us with a single source of truth which is one of the three fundamental principles of Redux.
+
+### Reducer
+
+Reducers are functions that describe how the state should be modified as a result of the action. There is just one reducer associated with the store but multiple reducers can be combined into one. A reducer is a function that takes an action and the current state and returns the new state

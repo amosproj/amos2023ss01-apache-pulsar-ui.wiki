@@ -45,4 +45,4 @@ Under the hood, we use Redux for state management. It means that we have a singl
 
 ### Reducer
 
-Reducers are functions that describe how the state should be modified as a result of the action. There is just one reducer associated with the store but multiple reducers can be combined into one. A reducer is a function that takes an action and the current state and returns the new state
+Reducers are functions that describe how the state should be modified as a result of the action. There is just one reducer associated with the store but multiple reducers can be combined into one. 

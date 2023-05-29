@@ -1,4 +1,4 @@
-## Preparations
+# Preparations
 Configure the application with a config file, and make sure the application is up and running. To start the app, follow the instructions in [Build Documentation](https://github.com/amosproj/amos2023ss01-apache-pulsar-ui/wiki/Build-Documentation).
 
 # Workflow

@@ -15,6 +15,8 @@ docker build -t [the_tag_of_image] .
 
 ## Backend
 
+_Please make sure you have a Java SDK 17.0.1 or higher as well as Docker installed._
+
 To **build** the application JAR, run the following command in the `backend` directory:
 
 ```./mvnw package -DskipTests```

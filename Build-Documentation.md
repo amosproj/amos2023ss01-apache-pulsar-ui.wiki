@@ -34,7 +34,7 @@ docker-compose --profile backend --profile frontend --profile demodata -f docker
 
 Notes: 
 * The `docker-compose.yml` includes the pulsar, backend and frontend services.
-* The `docker-compose-setup.yml` includes services for the local or AWS demodata setup. `-f` selects the files used for the startup.
+* The `docker-compose-setup.yml` includes services for the local demodata setup. `-f` selects the files used for the startup.
 * `--build` is needed for the first startup, or when the demodata docker images are changed
 * `-d` runs the container in the background, so u can close the terminal without terminating the app itself.
 * `--profile demodata` is needed when you want to create the demo topology and start the demo producers & consumers, that will continuously send and receive messages

@@ -16,6 +16,8 @@ Start Docker Desktop and create the pulsar setup from the root-directory with:
 
 ```bash
 echo BACKEND_IP=localhost >> .env
+```
+```bash
 docker-compose --profile backend --profile frontend up --build -d
 ```
 
@@ -25,6 +27,8 @@ Start Docker Desktop and create the pulsar setup from the root-directory with:
 
 ```bash
 echo BACKEND_IP=localhost >> .env
+```
+```bash
 docker-compose --profile backend --profile frontend --profile demodata -f docker-compose.yml -f docker-compose-setup.yml up --build -d
 ```
 

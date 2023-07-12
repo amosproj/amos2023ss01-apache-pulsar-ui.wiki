@@ -17,7 +17,7 @@ Reducers are functions that describe how the state should be modified as a resul
 
 The following diagram shows the architecture of the backend of our application.
 
-![backend-design](https://github.com/amosproj/amos2023ss01-apache-pulsar-ui/assets/61870854/c289834b-2f1c-4eca-a4d9-b6604bf636ff)
+![Backend-Architecture](https://github.com/amosproj/amos2023ss01-apache-pulsar-ui/assets/61870854/4569921d-6a68-4681-b7a1-5b391b8e477d)
 
 
 ### Controller

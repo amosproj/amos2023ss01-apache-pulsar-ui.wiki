@@ -1,39 +1,38 @@
-## Frontend
-First, please make sure you have nodejs(version >= 18), yarn, and docker installed.
+## Requirements 
 
-To run **development server**, run the following command in the frontend directory:
+* Java Version **17.0.1** or higher 
+* Node.js Version **20.0.0** or higher
+* Docker Desktop
+
+## Startup
+
+First, build the application JAR from the `backend` directory with:
+
+`./mvnw package -DskipTests`
+
+### Start Frontend, Backend and Pulsar instance without demodata
+
+Start Docker Desktop and create the pulsar setup from the root-directory with:
+
 ```bash
-yarn install && yarn run start
+echo BACKEND_IP=localhost >> .env
+docker-compose --profile backend --profile frontend up --build -d
 ```
-The application is running on localhost:8081
 
+### Start Frontend, Backend and Pulsar instance with demodata
 
-To **build** the frontend, we use docker. Run the following command in the `frontend` directory:
+Start Docker Desktop and create the pulsar setup from the root-directory with:
+
 ```bash
-docker build -t [the_tag_of_image] .
+echo BACKEND_IP=localhost >> .env
+docker-compose --profile backend --profile frontend --profile demodata -f docker-compose.yml -f docker-compose-setup.yml up --build -d
 ```
-
-## Backend
-
-_Please make sure you have a Java SDK 17.0.1 or higher as well as Docker installed._
-
-To **build** the application JAR, run the following command in the `backend` directory:
-
-```./mvnw package -DskipTests```
-
-
-To **deploy** the application together with a pulsar instance, start Docker Desktop and run the following command in the root-directory:
-
-```docker-compose --profile demodata --profile backend up --build```
 
 Notes: 
-* `--build` is needed for the first startup, or when the application or the demodata docker images are changed
+* The `docker-compose.yml` includes the pulsar, backend and frontend services.
+* The `docker-compose-setup.yml` includes services for the local or AWS demodata setup. `-f` selects the files used for the startup.
+* `--build` is needed for the first startup, or when the demodata docker images are changed
+* `-d` runs the container in the background, so u can close the terminal without terminating the app itself.
 * `--profile demodata` is needed when you want to create the demo topology and start the demo producers & consumers, that will continuously send and receive messages
 * `--profile backend` is needed when you want to start the backend via the docker-compose setup. See below for starting it manually.
-
-### Starting the backend separately
-
-If you want to start the backend individually (e.g. during development), simply omit the `--profile backend` from the docker-compose command.
-Instead, start the application from the `backend` directory with:
-
-```./mvnw spring-boot:run```
+* `--profile frontend` is needed when you want to start the frontend via the docker-compose setup. 

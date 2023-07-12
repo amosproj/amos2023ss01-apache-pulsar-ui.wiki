@@ -26,17 +26,26 @@ The controller classes provide REST API endpoints for the frontend to send or re
 
 Our controllers are:
 
-* ClusterController: Provides a list of all clusters in the instance with aggregated information about each cluster like the amount of namespaces etc.
-* TenantController: Provides a list of all tenants across all clusters.
-* NamespaceController: Provides a list of all namespaces across all tenants.
+* ClusterController: 
+  * Provides a list of all clusters in the instance with aggregated information about each cluster, e.g. the number of tenants.
+  * Provides detailed information about a specified cluster.
+* TenantController: 
+  * Provides a list of all tenants across all clusters with aggregated information about each tenant, e.g. the number of namespaces.
+  * Provides the option to filter for specified tenants.
+  * Provides detailed information about a specified tenant.
+* NamespaceController: 
+  * Provides a list of all namespaces across all tenants with aggregated information about each namespace, e.g. the number of topics.
+  * Provides the option to filter for specified tenants and namespaces.
+  * Provides detailed information about a specified namespace.
 * TopicController: 
-  * Provides a list of all topics across all namespaces.
-  * Provides a list of all topics of a given namespace and tenant.
-  * Provides a topic by name.
-  * Allows to create a new topic.
+  * Provides a list of all topics across all namespaces with general information about each topic, e.g. the subscriptions.
+  * Provides the option to filter foe specified tenants, namespaces, topics, producer and subscriptions.
+  * Provides detailed information about a specified topic.
+  * Provides detailed information about a specified subscription.
+  * Provides detailed information about a specified producer.
+  * Provides detailed information about a specified consumer.
 * MessageController:
-  * Provides a list of all messages of a given topic and subscription.
-  * Allows to send a message.
+  * Provides a list of a specified amount of messages of a given topic, producer or subscription.
 * CacheController: Allows flushing the cache.
 
 ### Services 

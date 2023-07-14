@@ -47,7 +47,7 @@ When you click on the producer or subscriptions links, a modal will appear, disp
 
 <br />
 
-### Analyze Data streaming
+### Analyze Messages
 In the topics view, clicking on the drill-down button will open a modal that provides detailed information about the messages associated with that specific topic. <br />
 
 <img width="1440" alt="message-modal" src="https://github.com/amosproj/amos2023ss01-apache-pulsar-ui/assets/52439236/d3133dc3-ab0a-4cbf-a835-3e9a06c79f3f">

@@ -46,7 +46,8 @@ Our controllers are:
   * Provides detailed information about a specified consumer.
 * MessageController:
   * Provides a list of a specified amount of messages of a given topic, producer or subscription.
-* CacheController: Allows flushing the cache.
+* CacheController: 
+  * Allows flushing the cache.
 
 ### Services 
 

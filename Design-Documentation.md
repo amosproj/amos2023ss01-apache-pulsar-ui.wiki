@@ -2,7 +2,11 @@
 
 The following diagram shows the architecture of the Frontend of our application.
 
-![image](https://github.com/amosproj/amos2023ss01-apache-pulsar-ui/assets/52439236/f26c3acd-83b5-4a21-9ee6-045e1ddebe47)
+<p align="center">
+<img width="300" src="https://github.com/amosproj/amos2023ss01-apache-pulsar-ui/assets/52439236/a1b7843e-168a-485c-bbe0-e6e1bcae5528" />
+</p>
+
+
 
 ### Store
 

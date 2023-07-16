@@ -3,7 +3,7 @@
 The following diagram shows the architecture of the Frontend of our application.
 
 <p align="center">
-<img width="300" src="https://github.com/amosproj/amos2023ss01-apache-pulsar-ui/assets/52439236/a1b7843e-168a-485c-bbe0-e6e1bcae5528" />
+<img width="579" alt="frontend-architecture" src="https://github.com/amosproj/amos2023ss01-apache-pulsar-ui/assets/52439236/8fbaf002-3f00-4213-8a21-12b76252a082">
 </p>
 
 
